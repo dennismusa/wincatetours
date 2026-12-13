@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
-import Navbar from "./components/Navbar";
+import Navbar from "./components/Navbar"; 
 import Home from "./components/Home";
 import WhatsAppButton from "./components/WhatsAppButton";
 import Packages from "./components/Packages";
@@ -16,6 +16,8 @@ import Destinations from "./components/Destinations";
 import Gallery from "./components/Gallery";
 import Contact from "./components/Contact";
 //import  Itinerariessearch from "./components/Itinerariessearch";
+
+import Subscription from "./components/Subscription";
 
 import Aberdare from "./destination/Aberdare";
 import Diani from "./destination/Diani";
@@ -54,15 +56,15 @@ function App() {
         {/* NAVBAR */}
         <Navbar />
 
-        <main className="pt-20">
+    <main className="pt-20">
 
           <Routes>
 
             {/* HOME */}
-            <Route path="/" element={<Home />} />
-            <Route path="/home" element={<Home />} />
+        {/*    <Route path="/" element={<Home />} />
+        <Route path="/home" element={<Home />} />
 
-            {/* MAIN PAGES */}
+            {/* MAIN PAGES */}  {/*
             <Route path="/about" element={<About />} />
             <Route path="/activities" element={<Activities />} />
             <Route path="/safaris" element={<Safaris />} />
@@ -73,8 +75,10 @@ function App() {
             <Route path="/gallery" element={<Gallery />} />
             <Route path="/packages" element={<Packages />} />
             <Route path="/Services" element={<Services />} />
-            <Route path="/contact" element={<Contact />} />
-
+            <Route path="/contact" element={<Contact />} />    */}
+  
+            <Route path="/subscription" element={<Subscription />} />
+{/*
             <Route  path="/Beachholidayssafaris"  element={<Beachholidayssafaris />}/>
           <Route  path="/Flyingsafaris"  element={<Flyingsafaris />}/>
            <Route  path="/Honeymoonsafaris"  element={<Honeymoonsafaris />}/>
@@ -84,8 +88,8 @@ function App() {
           <Route  path="/Wildebeestsafaris"  element={<Wildebeestsafaris />}/>
           <Route  path="/ndutucalvingitineraries"  element={<Ndutucalvingitineraries />}/>
 
-
-            {/* DESTINATIONS */}
+  
+            {/* DESTINATIONS */}  {/*
             <Route path="/aberdare" element={<Aberdare />} />
             <Route path="/amboseli" element={<Amboseli />} />
             <Route path="/diani" element={<Diani />} />
@@ -101,7 +105,7 @@ function App() {
             
             <Route path="/tsavowest" element={<Tsavowest />} />
             <Route path="/lakenakuru" element={<LakeNakuru />} />
-            <Route path="/meru" element={<Meru />} />
+            <Route path="/meru" element={<Meru />} />   */} 
 
             {/* FALLBACK */}
             <Route path="*" element={<Navigate to="/" replace />} />
