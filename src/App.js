@@ -1,3 +1,4 @@
+/* eslint-disable no-unused-vars */
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
 import Navbar from "./components/Navbar"; 
@@ -7,6 +8,7 @@ import Packages from "./components/Packages";
 import About from "./components/About";
 import Activities from "./components/Activities";
 import Communitywork from "./components/Communitywork";
+// eslint-disable-next-line no-unused-vars
 import Faqs from "./components/Faqs";
 import Services from "./components/Services";
 import Safaris from "./components/Safaris";
