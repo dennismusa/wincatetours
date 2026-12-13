@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 export default function SubscriptionExpired() {
-  const whatsapp = "https://wa.me/254724938419";
+  const whatsapp = "https://wa.me/254793878019";
   const message = encodeURIComponent(
     ", ."
   );
@@ -174,7 +174,7 @@ export default function SubscriptionExpired() {
                             KSh
                           </span>
                           <span className="text-6xl font-black tracking-tighter">
-                            300
+                            350
                           </span>
                         </div>
                         <p className="mt-1 text-xs text-gray-500">
