@@ -53,7 +53,7 @@ function App() {
 
           <Routes>
 
-            {/* ACTIVE PAGE */}
+            {/* ACTIVE PAGE */} {/*
             <Route path="/" element={<Subscription />} />
            {/* <Route path="/subscription" element={<Subscription />} />  */}
 
