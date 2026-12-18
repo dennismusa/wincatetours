@@ -55,11 +55,11 @@ function App() {
 
             {/* ACTIVE PAGE */}
             <Route path="/" element={<Subscription />} />
-            <Route path="/subscription" element={<Subscription />} />
+           {/* <Route path="/subscription" element={<Subscription />} />  */}
 
             {/* TEMPORARILY DISABLED ROUTES */}
 
-            {/*
+            
             <Route path="/home" element={<Home />} />
 
             <Route path="/about" element={<About />} />
@@ -98,7 +98,7 @@ function App() {
             <Route path="/tsavowest" element={<Tsavowest />} />
             <Route path="/lakenakuru" element={<LakeNakuru />} />
             <Route path="/meru" element={<Meru />} />
-            */}
+            
 
             {/* Redirect all other URLs to Subscription */}
             <Route path="*" element={<Navigate to="/" replace />} />
@@ -106,10 +106,10 @@ function App() {
           </Routes>
 
           {/* Temporarily disabled */}
-          {/*
+          
           <WhatsAppButton />
           <Navbar />
-          */}
+          
 
         </main>
       </div>
