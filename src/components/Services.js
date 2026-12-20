@@ -1618,10 +1618,10 @@ const Services = () => {
   </p>
 
   <a
-    href="mailto:info@wincatetoursandtravels.com"
+    href="mailto:wincatemuthoni2@gmail.com"
     className="break-all transition hover:text-[#FF4C9A]"
   >
-    info@wincatetoursandtravels.com
+    wincatemuthoni2@gmail.com
   </a>
 </div>
           <div>

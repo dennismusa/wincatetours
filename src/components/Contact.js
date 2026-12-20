@@ -190,7 +190,7 @@ Thank you.
 
           {/* Email */}
           <a
-            href="mailto:info@wincatetoursandtravels.com"
+            href="mailto:wincatemuthoni2@gmail.com"
             className="group rounded-[1.5rem] bg-white p-6 shadow-xl ring-1 ring-black/5 transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
           >
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EC1676]/10 transition group-hover:bg-[#EC1676]">
@@ -205,7 +205,7 @@ Thank you.
             </p>
 
             <p className="mt-2 break-all text-sm font-black text-[#17151A]">
-              info@wincatetoursandtravels.com
+              wincatemuthoni2@gmail.com
             </p>
           </a>
 
@@ -1205,10 +1205,10 @@ Thank you.
   </p>
 
   <a
-    href="mailto:info@wincatetoursandtravels.com"
+    href="mailto:wincatemuthoni2@gmail.com"
     className="break-all transition hover:text-[#FF4C9A]"
   >
-    info@wincatetoursandtravels.com
+    wincatemuthoni2@gmail.com
   </a>
 </div>
           <div>

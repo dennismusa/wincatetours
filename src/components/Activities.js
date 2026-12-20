@@ -1287,10 +1287,10 @@ export default function Activities() {
                   </span>
 
                   <a
-                    href="mailto: info@daffar.co.ke"
+                    href="mailto: wincatemuthoni2@gmail.com"
                     className="mt-1 block text-white/60 transition hover:text-[#F5A623]"
                   >
-                     info@daffar.co.ke
+                     wincatemuthoni2@gmail.com
                   </a>
                 </div>
 
